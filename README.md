@@ -2,4 +2,5 @@
 
 ## Doing things on the web
 
+- [Common practices in coding / Full-stack](https://github.com/476C6F7279325541/Full-stack-Notes)
 - [Frontend](https://github.com/476C6F7279325541/FE-Notes)
