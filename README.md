@@ -8,11 +8,11 @@ I prioritize this block over tech skills, as they are harder to build "on-the-go
 
 I combine both tech skills, ability to quickly learn new tools, creative approach and compassionate communication.
 
-<!-- TODO list them -- >
+<!-- TODO list them -->
 
 ## Tech skills
 
-<!-- TODO list them -- >
+<!-- TODO list them -->
 
 
 ## Doing things on the web 
