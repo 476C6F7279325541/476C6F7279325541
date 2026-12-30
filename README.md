@@ -31,6 +31,8 @@ Here are links to my notes, thoughts, best practices. The links are grouped by t
 
 ## Projects
 
+## Professional experience
+
 There was a lot done over more than a decade in tech. Most of it is under NDA. Other commercial & pro-bono projects I wouldn't list here for privacy reasons. (Don't hesitate to ask though!)
 
 ### Past 3 years
